@@ -3,17 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Crypto Alpha — Systematic Trading</title>
+<title>크립토 알파와 자동매매</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#0a0a0f;color:#e0e0e0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.7}
-.container{max-width:800px;margin:0 auto;padding:40px 24px}
-h1{font-size:2.4em;color:#fff;margin-bottom:8px;letter-spacing:-1px}
-h2{font-size:1.6em;color:#00d4aa;margin:48px 0 16px;border-bottom:1px solid #1a1a2e;padding-bottom:8px}
-h3{font-size:1.1em;color:#8888ff;margin:24px 0 8px}
-p{margin:12px 0;color:#b0b0b0}
-.hero{text-align:center;padding:80px 0 40px}
-.hero p{font-size:1.2em;color:#666}
+body{background:#0a0a0f;color:#e0e0e0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.8}
+.container{max-width:760px;margin:0 auto;padding:40px 24px}
+h1{font-size:2.2em;color:#fff;margin-bottom:8px;letter-spacing:-1px}
+h2{font-size:1.5em;color:#00d4aa;margin:56px 0 16px;border-bottom:1px solid #1a1a2e;padding-bottom:8px}
+h3{font-size:1.1em;color:#8888ff;margin:28px 0 8px}
+p{margin:14px 0;color:#b0b0b0}
+.hero{text-align:center;padding:80px 0 48px}
+.hero h1{font-size:2.6em;line-height:1.3}
+.hero p{font-size:1.15em;color:#666;margin-top:12px}
 .stat{display:inline-block;background:#111;border:1px solid #222;border-radius:12px;padding:20px 28px;margin:8px;text-align:center}
 .stat .num{font-size:2em;color:#00d4aa;font-weight:700}
 .stat .label{font-size:0.85em;color:#666;margin-top:4px}
@@ -22,176 +23,188 @@ table{width:100%;border-collapse:collapse;margin:16px 0}
 th{background:#111;color:#00d4aa;padding:10px 12px;text-align:left;font-size:0.85em;text-transform:uppercase;letter-spacing:1px}
 td{padding:10px 12px;border-bottom:1px solid #1a1a2e;font-size:0.95em}
 tr:hover td{background:#0d0d18}
-.highlight{color:#00d4aa}
-.warn{color:#ff6b6b}
+.g{color:#00d4aa}
+.r{color:#ff6b6b}
+.y{color:#f0c040}
 .card{background:#111;border:1px solid #1a1a2e;border-radius:12px;padding:24px;margin:16px 0}
-.card h3{margin-top:0}
-.phase{display:flex;gap:16px;margin:8px 0;align-items:flex-start}
-.phase-num{background:#00d4aa;color:#000;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0}
-.phase-content{flex:1}
-.tag{display:inline-block;background:#1a1a2e;color:#8888ff;padding:2px 10px;border-radius:20px;font-size:0.8em;margin:2px 4px}
-blockquote{border-left:3px solid #00d4aa;padding:12px 20px;margin:16px 0;background:#0d0d18;border-radius:0 8px 8px 0;font-style:italic;color:#999}
-.footer{text-align:center;margin-top:64px;padding:32px 0;border-top:1px solid #1a1a2e;color:#444;font-size:0.85em}
-code{background:#1a1a2e;padding:2px 6px;border-radius:4px;font-size:0.9em;color:#00d4aa}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media(max-width:600px){.grid{grid-template-columns:1fr}.stat{display:block;margin:8px 0}}
+.card h3{margin-top:0;color:#fff}
+blockquote{border-left:3px solid #00d4aa;padding:12px 20px;margin:20px 0;background:#0d0d18;border-radius:0 8px 8px 0;color:#999}
+.divider{height:1px;background:linear-gradient(90deg,transparent,#1a1a2e,transparent);margin:48px 0}
+.tag{display:inline-block;background:#1a1a2e;color:#8888ff;padding:3px 12px;border-radius:20px;font-size:0.8em;margin:2px 4px}
+.footer{text-align:center;margin-top:64px;padding:32px 0;border-top:1px solid #1a1a2e;color:#333;font-size:0.85em}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.compare .card{text-align:center}
+.compare .card .num{font-size:1.8em;font-weight:700;margin:8px 0}
+.icon-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+.icon-card{background:#111;border:1px solid #1a1a2e;border-radius:12px;padding:20px;text-align:center}
+.icon-card .emoji{font-size:2em;margin-bottom:8px}
+.icon-card h4{color:#fff;margin-bottom:4px}
+.icon-card p{font-size:0.9em;margin:0;color:#888}
+@media(max-width:600px){.compare,.icon-grid{grid-template-columns:1fr}.stat{display:block;margin:8px 0}h1{font-size:1.8em}}
 </style>
 </head>
 <body>
 
 <div class="container">
 
+<!-- Hero -->
 <div class="hero">
-<p style="color:#00d4aa;font-size:0.9em;letter-spacing:3px;margin-bottom:16px">SYSTEMATIC TRADING</p>
-<h1>크립토 시장의 구조적 알파를<br>자동으로 수확합니다</h1>
-<p>24개월 백테스팅 · AI 코드 리뷰 · 실전 운영 중</p>
+<p style="color:#00d4aa;font-size:0.9em;letter-spacing:3px;margin-bottom:16px">CRYPTO ALPHA × AUTOMATION</p>
+<h1>크립토에서 알파를 찾고<br>자동으로 수확하는 방법</h1>
+<p>왜 크립토인가 · 왜 자동매매인가 · 왜 개인이 유리한가</p>
 </div>
 
+<!-- 시장 현황 -->
 <div class="stats">
 <div class="stat"><div class="num">74%</div><div class="label">트레이더가 손실<br>(Hyperliquid 공식)</div></div>
-<div class="stat"><div class="num">200+</div><div class="label">크립토 거래소<br>(가격 비효율)</div></div>
-<div class="stat"><div class="num">24/7</div><div class="label">시장 운영<br>(사람은 잠, 봇은 안 잠)</div></div>
+<div class="stat"><div class="num">200+</div><div class="label">크립토 거래소<br>(각각 다른 가격)</div></div>
+<div class="stat"><div class="num">24/7</div><div class="label">시장 운영<br>(연중무휴)</div></div>
 </div>
 
-<!-- Section 1 -->
-<h2>왜 크립토에 알파가 있는가</h2>
+<p style="text-align:center;color:#666;font-size:0.95em">74%가 잃는다는 건, 26%가 구조적으로 돈을 번다는 뜻입니다.<br>그들은 감으로 하지 않습니다. <span class="g">시스템</span>으로 합니다.</p>
+
+<!-- Part 1: 왜 크립토인가 -->
+<h2>Part 1 — 왜 크립토에 알파가 있는가</h2>
 
 <table>
-<tr><th>전통금융</th><th>크립토</th></tr>
-<tr><td>200년 역사, 효율적</td><td>15년 역사, <span class="highlight">비효율적</span></td></tr>
-<tr><td>거래소 3~4개</td><td><span class="highlight">거래소 200개+</span> (각각 다른 가격)</td></tr>
-<tr><td>PhD 퀀트 수만 명</td><td>대부분 개인 트레이더</td></tr>
-<tr><td>규제로 차익 제한</td><td>규제 미비 → <span class="highlight">차익 기회</span></td></tr>
-<tr><td>펀딩레이트 없음</td><td><span class="highlight">8시간마다 펀딩</span> (고유 수익원)</td></tr>
+<tr><th>항목</th><th>전통금융</th><th>크립토</th></tr>
+<tr><td>역사</td><td>200년</td><td class="g">15년 (비효율적)</td></tr>
+<tr><td>거래소</td><td>3~4개</td><td class="g">200개+ (가격 차이)</td></tr>
+<tr><td>참여자</td><td>PhD 퀀트 수만 명</td><td class="g">대부분 개인</td></tr>
+<tr><td>규제</td><td>차익 거래 제한</td><td class="g">규제 미비 → 기회</td></tr>
+<tr><td>거래시간</td><td>주 5일, 6.5시간</td><td class="g">24시간 365일</td></tr>
+<tr><td>펀딩레이트</td><td>없음</td><td class="g">8시간마다 지급</td></tr>
+<tr><td>시장 효율성</td><td>높음 (알파 없음)</td><td class="g">낮음 (알파 풍부)</td></tr>
 </table>
 
 <blockquote>
-BTC ETF가 승인되고 블랙록이 들어왔지만, 그건 BTC 현물뿐입니다.<br>
-2선 거래소, 소형 알트, perp DEX — 기관이 못 오는 곳에 알파가 남아있습니다.
+주식 시장에서 개인이 기관을 이기기는 거의 불가능합니다.<br>
+200년 동안 모든 비효율이 발견됐고, 거래량의 70%가 알고리즘입니다.<br><br>
+<strong>크립토는 아직 그 단계가 아닙니다.</strong>
 </blockquote>
 
+<!-- 크립토 고유 알파 -->
+<h2>크립토에만 존재하는 구조적 알파</h2>
+
 <div class="card">
-<h3>기관이 안 오는 이유</h3>
+<h3>1. 거래소 간 가격 차이</h3>
+<p>200개 거래소가 각각 다른 가격을 형성합니다. 같은 BTC가 거래소마다 $50~500 다릅니다. 주식에서 삼성전자가 증권사마다 다른 가격인 건 불가능하지만, 크립토에서는 <span class="g">일상</span>입니다.</p>
+</div>
+
+<div class="card">
+<h3>2. 펀딩레이트 (Funding Rate)</h3>
+<p>영구선물(Perpetual Futures)은 크립토 고유 상품입니다. 8시간마다 롱/숏 간 자금이 이동합니다. 구조적으로 롱 편향 → <span class="g">숏 포지션이 돈을 받는 구조</span>.</p>
+<p style="font-size:0.9em;color:#666">Ethena의 sUSDe ($6B TVL)가 이 하나의 구조로 운영됩니다.</p>
+</div>
+
+<div class="card">
+<h3>3. DEX vs CEX 가격 괴리</h3>
+<p>온체인(DEX)과 오프체인(CEX)의 가격은 항상 다릅니다. 같은 토큰이 Hyperliquid에서는 $100인데 바이낸스에서는 $101. 이 괴리를 잡는 차익거래는 블록체인 고유의 기회입니다.</p>
+</div>
+
+<div class="card">
+<h3>4. 섹터 로테이션의 비효율</h3>
+<p>크립토는 밈 시즌, DeFi 시즌, L1 시즌이 돌아옵니다. 한 섹터가 과열되면 다른 섹터 대비 가격 괴리가 극단으로 벌어지고, 이는 <span class="g">반드시 회귀</span>합니다. 이 패턴은 전통금융보다 크립토에서 훨씬 극단적입니다.</p>
+</div>
+
+<div class="card">
+<h3>5. 시장 참여자의 수준</h3>
+<p>Hyperliquid 공식 통계: <span class="r">74%가 손실</span>. 상대방이 약합니다. 전통금융에서는 상대방이 골드만삭스입니다. 크립토에서는 상대방이 새벽 3시에 레버리지 100배로 롱 치는 개인입니다.</p>
+</div>
+
+<!-- Part 2: 기관이 못 오는 곳 -->
+<h2>Part 2 — 기관이 점령한 곳 vs 못 오는 곳</h2>
+
+<p>BTC ETF가 승인되고 블랙록이 들어왔습니다. 하지만 기관이 점령한 곳은 <span class="y">극히 일부</span>입니다.</p>
+
+<table>
+<tr><th colspan="3" style="color:#ff6b6b">기관이 점령한 영역 — 여기서는 이길 수 없음</th></tr>
+<tr><td>BTC 현물 매매</td><td class="r">알파 없음</td><td>ETF, 블랙록 독점</td></tr>
+<tr><td>BTC/ETH 선물 차익</td><td class="y">줄어듦</td><td>CME vs 바이낸스 차이 축소</td></tr>
+<tr><td>대형 CEX 마켓메이킹</td><td class="r">레드오션</td><td>Jump, Wintermute 독점</td></tr>
+</table>
+
+<table style="margin-top:24px">
+<tr><th colspan="3" style="color:#00d4aa">기관이 못 오는 영역 — 개인의 영역</th></tr>
+<tr><td>perp DEX<br><span style="font-size:0.8em;color:#666">(Hyperliquid, Lighter 등)</span></td><td class="g">알파 높음</td><td>커스터디 리스크, 규제 불확실</td></tr>
+<tr><td>소형 알트 펀딩 차익</td><td class="g">알파 높음</td><td>용량 한계 ($1M도 못 넣음)</td></tr>
+<tr><td>2선 거래소<br><span style="font-size:0.8em;color:#666">(빙엑스, 바이비트 등)</span></td><td class="g">알파 있음</td><td>기관 컴플라이언스 통과 불가</td></tr>
+<tr><td>교차섹터 페어 트레이딩</td><td class="g">알파 있음</td><td>$10만 이상이면 슬리피지</td></tr>
+</table>
+
+<div class="card">
+<h3>왜 기관이 못 오는가</h3>
 <p><span class="tag">컴플라이언스</span> <span class="tag">커스터디 리스크</span> <span class="tag">용량 한계</span> <span class="tag">평판 리스크</span></p>
-<p>기관은 $1억 단위로 움직여야 합니다. LINK/XRP 페어에 $100 넣는 건 기관이 절대 안 합니다.</p>
-<p><span class="highlight">소액에서만 가능한 알파 — 이것이 개인의 무기입니다.</span></p>
+<p style="margin-top:12px">기관은 <strong>$1억 단위</strong>로 움직여야 합니다.</p>
+<p>LINK/XRP 페어에 $100 넣는 건 기관이 절대 안 합니다.<br>수익이 $1이면 PhD 월급도 안 나오니까요.</p>
 </div>
 
-<!-- Section 2 -->
-<h2>검증된 전략</h2>
-
-<p>2년치 데이터, 10개+ 전략 테스트, AI 코드 리뷰를 거쳐 살아남은 전략입니다.</p>
-
-<div class="grid">
+<div class="compare">
 <div class="card">
-<h3>오더플로우 시그널</h3>
-<p>텔레그램 채널의 BTC 방향성 시그널을 자동 감지하고 지정가로 진입합니다.</p>
-<p><span class="highlight">승률 89%</span> · 6개월 +135%</p>
-<p style="font-size:0.85em;color:#666">오더북 분석 기반 · 자동 파싱 · 지정가 우선</p>
+<div class="num r">$1억</div>
+<p>기관의 최소 단위<br>→ 대형 코인만 가능<br>→ 알파 거의 없음</p>
 </div>
 <div class="card">
-<h3>교차섹터 페어 트레이딩</h3>
-<p>다른 섹터 코인 간 가격 괴리가 극단에 달하면 평균회귀에 베팅합니다.</p>
-<p><span class="highlight">57쌍 모니터링</span> · 3x 레버리지</p>
-<p style="font-size:0.85em;color:#666">z-score 기반 · 200MA 레짐 필터 · 자동 손절</p>
+<div class="num g">$1K~$50K</div>
+<p>개인의 영역<br>→ 틈새 시장 접근 가능<br>→ <strong>알파 풍부</strong></p>
 </div>
 </div>
-
-<div class="card">
-<h3>리스크 관리 (전략보다 중요)</h3>
-<table>
-<tr><td>동시 포지션</td><td>최대 3쌍</td></tr>
-<tr><td>코인 노출</td><td>최대 3쌍/코인</td></tr>
-<tr><td>포트폴리오 MDD</td><td>15% 강제 청산 + 24h 쿨다운</td></tr>
-<tr><td>건당 손절</td><td>-5%</td></tr>
-<tr><td>레짐 필터</td><td>강세장 자동 OFF (200MA)</td></tr>
-</table>
-</div>
-
-<!-- Section 3 -->
-<h2>검증 과정</h2>
-
-<div class="stats">
-<div class="stat"><div class="num">24개월</div><div class="label">백테스팅 기간</div></div>
-<div class="stat"><div class="num">10+</div><div class="label">기각된 전략</div></div>
-<div class="stat"><div class="num">3단계</div><div class="label">Walk-Forward OOS</div></div>
-</div>
-
-<table>
-<tr><th>검증 단계</th><th>결과</th></tr>
-<tr><td>In-Sample (12개월)</td><td><span class="highlight">+103%</span></td></tr>
-<tr><td>Out-of-Sample (12개월)</td><td><span class="highlight">+24%</span></td></tr>
-<tr><td>Walk-Forward TRUE OOS</td><td><span class="highlight">통과</span></td></tr>
-<tr><td>AI 적대적 리뷰 (Codex)</td><td>지적 4건 → 전부 수정</td></tr>
-<tr><td>거래소 수수료 보정</td><td><span class="highlight">수익 유지</span></td></tr>
-<tr><td>스트레스 테스트 (강세장)</td><td>200MA 필터로 보호</td></tr>
-</table>
 
 <blockquote>
-기각된 전략: z-score 단독, 롤링 리밸런싱, 변동성 필터, ADX 필터, ETH 홀딩, 5분봉 전환, 크로스 거래소 차익 등 — 전부 OOS에서 실패하여 폐기
+스케일하기 어렵다는 게 역설적으로 <span class="g">보호막</span>입니다.<br>
+기관이 들어올수록 대형 코인의 차익은 사라지지만,<br>
+<strong>소액으로만 가능한 틈새는 오히려 더 오래 남습니다.</strong>
 </blockquote>
 
-<!-- Section 4 -->
-<h2>현실적 기대 수익</h2>
+<!-- Part 3: 왜 크립토에서 알파를 찾기 쉬운가 -->
+<div class="divider"></div>
 
-<table>
-<tr><th>비교 대상</th><th>연 수익률</th></tr>
-<tr><td>은행 예금</td><td>3~4%</td></tr>
-<tr><td>S&P500</td><td>10%</td></tr>
-<tr><td>코인 스테이킹</td><td>5~15%</td></tr>
-<tr><td>헤지펀드 평균</td><td>15~20%</td></tr>
-<tr><td><strong>우리 전략 (보수적)</strong></td><td><strong class="highlight">30%</strong></td></tr>
-<tr><td><strong>우리 전략 (중간)</strong></td><td><strong class="highlight">60%</strong></td></tr>
-</table>
+<h2>Part 3 — 왜 크립토에서 알파를 찾기 쉬운가</h2>
 
-<p><span class="warn">주의:</span> 백테스팅 수익의 50~70%가 현실입니다. 연 30~60%는 현실 보정 후 수치입니다.</p>
+<div class="card">
+<h3>1. 데이터가 공개되어 있음</h3>
+<p>전통금융에서 오더북 데이터는 월 수백만원. 크립토에서는 <span class="g">모든 거래소 API가 무료</span>. 온체인 데이터도 블록체인에 공개. 개인도 기관과 같은 데이터에 접근할 수 있습니다.</p>
+</div>
 
-<!-- Section 5 -->
-<h2>플랫폼 비전</h2>
+<div class="card">
+<h3>2. 진입 장벽이 낮음</h3>
+<p>주식 알고리즘 트레이딩은 코로케이션, 라이선스, 최소 자본금이 필요합니다. 크립토는 <span class="g">API 키 하나와 $100이면 시작</span>할 수 있습니다.</p>
+</div>
 
-<p>개인 계정 $1~5만 수준에서 알파가 유지됩니다. 유저를 늘리면 총 AUM은 스케일하면서 전략 효율은 유지됩니다.</p>
+<div class="card">
+<h3>3. 비효율이 반복됨</h3>
+<p>밈 시즌 → 폭락 → DeFi 시즌 → 폭락. 이 사이클이 반복될 때마다 <span class="g">같은 패턴의 괴리가 발생</span>합니다. 한 번 찾은 알파가 반복적으로 작동합니다.</p>
+</div>
 
-<div class="card" style="background:linear-gradient(135deg,#0a0a1a,#111)">
-<p style="text-align:center;font-size:0.9em;color:#666">
-유저 A: $10K → 독립 봇 → 연 30~60%<br>
-유저 B: $10K → 독립 봇 → 연 30~60%<br>
-유저 C: $10K → 독립 봇 → 연 30~60%<br>
-...<br>
-<span class="highlight" style="font-size:1.2em">1,000명 × $10K = $10M AUM — 슬리피지 없음</span>
+<div class="card">
+<h3>4. 새로운 시장이 계속 생김</h3>
+<p>매주 새 토큰 상장, 새 DEX 런칭, 새 파생상품 출시. 전통금융은 10년에 한 번 새 상품이 나오지만, 크립토는 <span class="g">매주 새로운 비효율</span>이 만들어집니다.</p>
+</div>
+
+<div class="card">
+<h3>5. 테스트가 빠름</h3>
+<p>아이디어 → 백테스팅 → 실전 배포까지 <span class="g">하루면 가능</span>합니다. 전통금융에서는 규제 승인, 인프라 구축에 수개월이 걸립니다.</p>
+</div>
+
+<!-- 결론 -->
+<div class="divider"></div>
+
+<div style="text-align:center;padding:40px 0">
+<h2 style="border:none;margin:0 0 24px">결론</h2>
+<p style="font-size:1.05em;color:#fff;line-height:2.2">
+크립토 시장에는 <span class="g">구조적 알파</span>가 있습니다.<br>
+기관이 못 오는 곳에 <span class="g">개인의 기회</span>가 있습니다.<br>
+24시간 시장에서 <span class="g">자동매매</span>가 사람을 이깁니다.<br>
+데이터가 공개되어 있어 <span class="g">누구나 연구</span>할 수 있습니다.<br>
+<br>
+<span class="g" style="font-size:1.3em">찾고, 검증하고, 자동화하면 됩니다.</span>
 </p>
 </div>
 
-<h3>로드맵</h3>
-
-<div class="phase">
-<div class="phase-num">1</div>
-<div class="phase-content"><strong>실전 검증</strong> — $1K로 1~3개월 전략 증명 <span class="tag">진행 중</span></div>
-</div>
-<div class="phase">
-<div class="phase-num">2</div>
-<div class="phase-content"><strong>클로즈드 베타</strong> — 5~10명, 성과 트래킹 대시보드</div>
-</div>
-<div class="phase">
-<div class="phase-num">3</div>
-<div class="phase-content"><strong>플랫폼 MVP</strong> — 웹 대시보드, 자동 온보딩, 과금</div>
-</div>
-<div class="phase">
-<div class="phase-num">4</div>
-<div class="phase-content"><strong>스케일</strong> — 전략 추가, 거래소 확장, 토큰화 검토</div>
-</div>
-
-<h3>수익 모델</h3>
-<table>
-<tr><td>성과 수수료</td><td>수익의 15%</td></tr>
-<tr><td>거래소 레퍼럴</td><td>거래량 비례 패시브</td></tr>
-<tr><td>구독료</td><td>월 $50~100</td></tr>
-</table>
-
-<!-- Footer -->
 <div class="footer">
-<p>본 자료는 투자 권유가 아닌 기술 연구 목적입니다.</p>
+<p>본 자료는 투자 권유가 아닌 교육 목적입니다.</p>
 <p>과거 수익이 미래를 보장하지 않습니다.</p>
-<p style="margin-top:16px;color:#333">2026.04</p>
+<p style="margin-top:16px;color:#222">2026.04</p>
 </div>
 
 </div>
