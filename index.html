@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crypto Alpha — Systematic Trading</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0f;color:#e0e0e0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.7}
+.container{max-width:800px;margin:0 auto;padding:40px 24px}
+h1{font-size:2.4em;color:#fff;margin-bottom:8px;letter-spacing:-1px}
+h2{font-size:1.6em;color:#00d4aa;margin:48px 0 16px;border-bottom:1px solid #1a1a2e;padding-bottom:8px}
+h3{font-size:1.1em;color:#8888ff;margin:24px 0 8px}
+p{margin:12px 0;color:#b0b0b0}
+.hero{text-align:center;padding:80px 0 40px}
+.hero p{font-size:1.2em;color:#666}
+.stat{display:inline-block;background:#111;border:1px solid #222;border-radius:12px;padding:20px 28px;margin:8px;text-align:center}
+.stat .num{font-size:2em;color:#00d4aa;font-weight:700}
+.stat .label{font-size:0.85em;color:#666;margin-top:4px}
+.stats{text-align:center;margin:32px 0}
+table{width:100%;border-collapse:collapse;margin:16px 0}
+th{background:#111;color:#00d4aa;padding:10px 12px;text-align:left;font-size:0.85em;text-transform:uppercase;letter-spacing:1px}
+td{padding:10px 12px;border-bottom:1px solid #1a1a2e;font-size:0.95em}
+tr:hover td{background:#0d0d18}
+.highlight{color:#00d4aa}
+.warn{color:#ff6b6b}
+.card{background:#111;border:1px solid #1a1a2e;border-radius:12px;padding:24px;margin:16px 0}
+.card h3{margin-top:0}
+.phase{display:flex;gap:16px;margin:8px 0;align-items:flex-start}
+.phase-num{background:#00d4aa;color:#000;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0}
+.phase-content{flex:1}
+.tag{display:inline-block;background:#1a1a2e;color:#8888ff;padding:2px 10px;border-radius:20px;font-size:0.8em;margin:2px 4px}
+blockquote{border-left:3px solid #00d4aa;padding:12px 20px;margin:16px 0;background:#0d0d18;border-radius:0 8px 8px 0;font-style:italic;color:#999}
+.footer{text-align:center;margin-top:64px;padding:32px 0;border-top:1px solid #1a1a2e;color:#444;font-size:0.85em}
+code{background:#1a1a2e;padding:2px 6px;border-radius:4px;font-size:0.9em;color:#00d4aa}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:600px){.grid{grid-template-columns:1fr}.stat{display:block;margin:8px 0}}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="hero">
+<p style="color:#00d4aa;font-size:0.9em;letter-spacing:3px;margin-bottom:16px">SYSTEMATIC TRADING</p>
+<h1>크립토 시장의 구조적 알파를<br>자동으로 수확합니다</h1>
+<p>24개월 백테스팅 · AI 코드 리뷰 · 실전 운영 중</p>
+</div>
+
+<div class="stats">
+<div class="stat"><div class="num">74%</div><div class="label">트레이더가 손실<br>(Hyperliquid 공식)</div></div>
+<div class="stat"><div class="num">200+</div><div class="label">크립토 거래소<br>(가격 비효율)</div></div>
+<div class="stat"><div class="num">24/7</div><div class="label">시장 운영<br>(사람은 잠, 봇은 안 잠)</div></div>
+</div>
+
+<!-- Section 1 -->
+<h2>왜 크립토에 알파가 있는가</h2>
+
+<table>
+<tr><th>전통금융</th><th>크립토</th></tr>
+<tr><td>200년 역사, 효율적</td><td>15년 역사, <span class="highlight">비효율적</span></td></tr>
+<tr><td>거래소 3~4개</td><td><span class="highlight">거래소 200개+</span> (각각 다른 가격)</td></tr>
+<tr><td>PhD 퀀트 수만 명</td><td>대부분 개인 트레이더</td></tr>
+<tr><td>규제로 차익 제한</td><td>규제 미비 → <span class="highlight">차익 기회</span></td></tr>
+<tr><td>펀딩레이트 없음</td><td><span class="highlight">8시간마다 펀딩</span> (고유 수익원)</td></tr>
+</table>
+
+<blockquote>
+BTC ETF가 승인되고 블랙록이 들어왔지만, 그건 BTC 현물뿐입니다.<br>
+2선 거래소, 소형 알트, perp DEX — 기관이 못 오는 곳에 알파가 남아있습니다.
+</blockquote>
+
+<div class="card">
+<h3>기관이 안 오는 이유</h3>
+<p><span class="tag">컴플라이언스</span> <span class="tag">커스터디 리스크</span> <span class="tag">용량 한계</span> <span class="tag">평판 리스크</span></p>
+<p>기관은 $1억 단위로 움직여야 합니다. LINK/XRP 페어에 $100 넣는 건 기관이 절대 안 합니다.</p>
+<p><span class="highlight">소액에서만 가능한 알파 — 이것이 개인의 무기입니다.</span></p>
+</div>
+
+<!-- Section 2 -->
+<h2>검증된 전략</h2>
+
+<p>2년치 데이터, 10개+ 전략 테스트, AI 코드 리뷰를 거쳐 살아남은 전략입니다.</p>
+
+<div class="grid">
+<div class="card">
+<h3>오더플로우 시그널</h3>
+<p>텔레그램 채널의 BTC 방향성 시그널을 자동 감지하고 지정가로 진입합니다.</p>
+<p><span class="highlight">승률 89%</span> · 6개월 +135%</p>
+<p style="font-size:0.85em;color:#666">오더북 분석 기반 · 자동 파싱 · 지정가 우선</p>
+</div>
+<div class="card">
+<h3>교차섹터 페어 트레이딩</h3>
+<p>다른 섹터 코인 간 가격 괴리가 극단에 달하면 평균회귀에 베팅합니다.</p>
+<p><span class="highlight">57쌍 모니터링</span> · 3x 레버리지</p>
+<p style="font-size:0.85em;color:#666">z-score 기반 · 200MA 레짐 필터 · 자동 손절</p>
+</div>
+</div>
+
+<div class="card">
+<h3>리스크 관리 (전략보다 중요)</h3>
+<table>
+<tr><td>동시 포지션</td><td>최대 3쌍</td></tr>
+<tr><td>코인 노출</td><td>최대 3쌍/코인</td></tr>
+<tr><td>포트폴리오 MDD</td><td>15% 강제 청산 + 24h 쿨다운</td></tr>
+<tr><td>건당 손절</td><td>-5%</td></tr>
+<tr><td>레짐 필터</td><td>강세장 자동 OFF (200MA)</td></tr>
+</table>
+</div>
+
+<!-- Section 3 -->
+<h2>검증 과정</h2>
+
+<div class="stats">
+<div class="stat"><div class="num">24개월</div><div class="label">백테스팅 기간</div></div>
+<div class="stat"><div class="num">10+</div><div class="label">기각된 전략</div></div>
+<div class="stat"><div class="num">3단계</div><div class="label">Walk-Forward OOS</div></div>
+</div>
+
+<table>
+<tr><th>검증 단계</th><th>결과</th></tr>
+<tr><td>In-Sample (12개월)</td><td><span class="highlight">+103%</span></td></tr>
+<tr><td>Out-of-Sample (12개월)</td><td><span class="highlight">+24%</span></td></tr>
+<tr><td>Walk-Forward TRUE OOS</td><td><span class="highlight">통과</span></td></tr>
+<tr><td>AI 적대적 리뷰 (Codex)</td><td>지적 4건 → 전부 수정</td></tr>
+<tr><td>거래소 수수료 보정</td><td><span class="highlight">수익 유지</span></td></tr>
+<tr><td>스트레스 테스트 (강세장)</td><td>200MA 필터로 보호</td></tr>
+</table>
+
+<blockquote>
+기각된 전략: z-score 단독, 롤링 리밸런싱, 변동성 필터, ADX 필터, ETH 홀딩, 5분봉 전환, 크로스 거래소 차익 등 — 전부 OOS에서 실패하여 폐기
+</blockquote>
+
+<!-- Section 4 -->
+<h2>현실적 기대 수익</h2>
+
+<table>
+<tr><th>비교 대상</th><th>연 수익률</th></tr>
+<tr><td>은행 예금</td><td>3~4%</td></tr>
+<tr><td>S&P500</td><td>10%</td></tr>
+<tr><td>코인 스테이킹</td><td>5~15%</td></tr>
+<tr><td>헤지펀드 평균</td><td>15~20%</td></tr>
+<tr><td><strong>우리 전략 (보수적)</strong></td><td><strong class="highlight">30%</strong></td></tr>
+<tr><td><strong>우리 전략 (중간)</strong></td><td><strong class="highlight">60%</strong></td></tr>
+</table>
+
+<p><span class="warn">주의:</span> 백테스팅 수익의 50~70%가 현실입니다. 연 30~60%는 현실 보정 후 수치입니다.</p>
+
+<!-- Section 5 -->
+<h2>플랫폼 비전</h2>
+
+<p>개인 계정 $1~5만 수준에서 알파가 유지됩니다. 유저를 늘리면 총 AUM은 스케일하면서 전략 효율은 유지됩니다.</p>
+
+<div class="card" style="background:linear-gradient(135deg,#0a0a1a,#111)">
+<p style="text-align:center;font-size:0.9em;color:#666">
+유저 A: $10K → 독립 봇 → 연 30~60%<br>
+유저 B: $10K → 독립 봇 → 연 30~60%<br>
+유저 C: $10K → 독립 봇 → 연 30~60%<br>
+...<br>
+<span class="highlight" style="font-size:1.2em">1,000명 × $10K = $10M AUM — 슬리피지 없음</span>
+</p>
+</div>
+
+<h3>로드맵</h3>
+
+<div class="phase">
+<div class="phase-num">1</div>
+<div class="phase-content"><strong>실전 검증</strong> — $1K로 1~3개월 전략 증명 <span class="tag">진행 중</span></div>
+</div>
+<div class="phase">
+<div class="phase-num">2</div>
+<div class="phase-content"><strong>클로즈드 베타</strong> — 5~10명, 성과 트래킹 대시보드</div>
+</div>
+<div class="phase">
+<div class="phase-num">3</div>
+<div class="phase-content"><strong>플랫폼 MVP</strong> — 웹 대시보드, 자동 온보딩, 과금</div>
+</div>
+<div class="phase">
+<div class="phase-num">4</div>
+<div class="phase-content"><strong>스케일</strong> — 전략 추가, 거래소 확장, 토큰화 검토</div>
+</div>
+
+<h3>수익 모델</h3>
+<table>
+<tr><td>성과 수수료</td><td>수익의 15%</td></tr>
+<tr><td>거래소 레퍼럴</td><td>거래량 비례 패시브</td></tr>
+<tr><td>구독료</td><td>월 $50~100</td></tr>
+</table>
+
+<!-- Footer -->
+<div class="footer">
+<p>본 자료는 투자 권유가 아닌 기술 연구 목적입니다.</p>
+<p>과거 수익이 미래를 보장하지 않습니다.</p>
+<p style="margin-top:16px;color:#333">2026.04</p>
+</div>
+
+</div>
+</body>
+</html>
